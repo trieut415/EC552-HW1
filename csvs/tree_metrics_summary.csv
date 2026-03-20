@@ -1,0 +1,4 @@
+tree_type,metric_1,value_1,metric_2,value_2
+binary_classification,accuracy,0.9282735613010842,f1,0.9284228048272992
+regression,rmse,0.6466812714495106,r2,0.7303164184429509
+multiclass_classification,accuracy,0.6449124270225187,f1_macro,0.6158337102207718
